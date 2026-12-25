@@ -209,6 +209,13 @@
     .section-head { grid-template-columns: 1fr; }
     .section-num { border-right: none; border-bottom: 1px solid var(--rule); padding-bottom: 6px; }
   }
+  .bars { margin: 18px 0 16px; }
+  .bars figcaption { font-size: 14px; margin-bottom: 10px; color: var(--ink); }
+  .bar-row { display: grid; grid-template-columns: 210px 1fr; gap: 14px; align-items: center; margin: 7px 0; font-size: 13.5px; color: var(--ink-soft); }
+  .bar-row div { display: flex; align-items: center; gap: 10px; }
+  .bar-row i { display: block; height: 18px; min-width: 3px; }
+  .bar-row b { font-family: "SF Mono", Consolas, monospace; font-size: 13px; color: var(--ink); }
+  @media (max-width: 600px) { .bar-row { grid-template-columns: 1fr; gap: 3px; } }
 </style>
 </head>
 <body>
@@ -234,12 +241,13 @@
     <div>
       <p class="docket"><span>COMMERCIAL INSIGHT</span><span>DATA ANALYSIS</span><span>AI-ENABLED WORKFLOWS</span></p>
       <h1 class="display">From business<br>questions to<br>clear decisions.</h1>
-      <p class="tagline">Commercial insight, data analysis and AI-enabled workflows — evidence tagged, assumptions disclosed, nothing overstated.</p>
+      <p class="tagline">Commercial insight, data analysis and AI-enabled workflows, grounded in B2B account and retail marketing experience.</p>
       <div class="ctarow">
         <a class="cta primary" href="cv.html">Read CV →</a>
         <a class="cta" href="#commercial">Explore the work</a>
         <a class="cta" href="https://github.com/Morning523">GitHub ↗</a>
         <a class="cta" href="https://www.linkedin.com/in/menglin-tsai-51228a213">LinkedIn ↗</a>
+        <a class="cta" href="mailto:leotsai2802@gmail.com">Email</a>
       </div>
     </div>
   </section>
@@ -273,7 +281,6 @@
     </div>
     <div class="cards">
       <div class="card wide">
-        <div class="tag-row"><span class="tag confirmed">Confirmed</span></div>
         <div class="meta">Client project · Warwick Business School × BT Business · Python / R / Excel / AI-assisted workflow</div>
         <h3>Building a customer-needs view for BT Business</h3>
         <p>Led customer-needs research in a three-person consulting team, analysing UK business survey evidence and structuring 60 needs into 10 categories; contributed to exploratory needs-based segmentation by reviewing candidate profiles against the framework.</p>
@@ -286,16 +293,33 @@
         <p class="caveat">Client data and internal segmentation details are omitted; recommendations are not claimed as implemented results.</p>
       </div>
 
-      <div class="card">
+      <div class="card wide">
+        <div class="tag-row"><span class="tag modelled">Case study</span></div>
+        <div class="meta">Presented to 180 Degrees Warwick · Individual work · Cost diagnosis / prioritisation</div>
+        <h3>Where is a financial literacy charity losing capacity?</h3>
+        <p>EduFinance runs workshops across three Kenyan counties and coordinates them by hand. I costed four operational problems to decide what to fix first.</p>
+        <figure class="bars" style="margin-left:0;margin-right:0">
+          <figcaption><strong>Admin time costs about four times the other three problems combined</strong> (estimated USD per year)</figcaption>
+          <div class="bar-row"><span>Staff time on manual admin</span><div><i style="width:calc((100% - 70px) * 1.0);background:var(--flag)"></i><b>$24,000</b></div></div><div class="bar-row"><span>Cancelled workshops</span><div><i style="width:calc((100% - 70px) * 0.125);background:var(--ink-soft)"></i><b>$3,000</b></div></div><div class="bar-row"><span>Data errors and rework</span><div><i style="width:calc((100% - 70px) * 0.075);background:var(--ink-soft)"></i><b>$1,800</b></div></div><div class="bar-row"><span>Replacing facilitators</span><div><i style="width:calc((100% - 70px) * 0.067);background:var(--ink-soft)"></i><b>$1,600</b></div></div>
+        </figure>
+        <p><strong>Recommendation:</strong> spend $15,000 over two years on scheduling and data collection first, then reinvest part of the savings in keeping facilitators.</p>
+        <p class="caveat">Case estimates from stated assumptions, not measured or delivered savings. Totals recalculated to $30,400; the original slide showed about $25,000.</p>
+      </div>
+
+      <div class="card wide">
         <div class="tag-row"><span class="tag modelled">Case study</span></div>
         <div class="meta">Enactus × WCS Case Competition · Winner · Market analysis / competitor research / market sizing</div>
         <h3>Biofuel market-entry strategy</h3>
         <p>Led market analysis for a five-person team asking whether the fictional company Aether Energy should enter biofuels: demand forecasting, competitor benchmarking and market sizing. The team recommended a processing joint venture paired with organic distribution growth.</p>
-        <p class="caveat">Fictional case using public market data. Teammates built the financial model; my part was market analysis, competitor research and market-entry direction.</p>
+        <figure class="bars" style="margin-left:0;margin-right:0">
+          <figcaption><strong>Demand growth is in HVO and aviation fuel, not the larger established fuels</strong> (forecast growth 2026 to 2030, billion litres)</figcaption>
+          <div class="bar-row"><span>SAF (aviation fuel)</span><div><i style="width:calc((100% - 170px) * 1.000);background:var(--flag)"></i><b>+263% (5.9 → 21.4)</b></div></div><div class="bar-row"><span>HVO (renewable diesel)</span><div><i style="width:calc((100% - 170px) * 0.213);background:var(--flag)"></i><b>+56% (24.1 → 37.6)</b></div></div><div class="bar-row"><span>Bioethanol</span><div><i style="width:calc((100% - 170px) * 0.021);background:var(--ink-soft)"></i><b>+6% (118.8 → 125.5)</b></div></div><div class="bar-row"><span>Biodiesel</span><div><i style="width:calc((100% - 170px) * 0.012);background:var(--ink-soft)"></i><b>+3% (52.9 → 54.5)</b></div></div>
+        </figure>
+        <p class="caveat">Fictional case using published industry forecasts. Teammates built the financial model; my part was market analysis, competitor research and market-entry direction.</p>
         <p class="link-out"><a href="https://github.com/Morning523/Morning523-analytics-coursework-portfolio/blob/main/case-studies/biofuel-market-entry-strategy/biofuel_market_entry_strategy.md">Read the team case ↗</a></p>
       </div>
 
-      <div class="card">
+      <div class="card wide">
         <div class="tag-row"><span class="tag coursework">Coursework</span></div>
         <div class="meta">Team coursework · SQL / Tableau</div>
         <h3>When do subscription customers churn?</h3>
